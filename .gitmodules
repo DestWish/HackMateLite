@@ -3,4 +3,4 @@
 	url = https://github.com/DestWish/HackMateLite-backend
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/DestWish/HackMateLite-Frontend
+	url = https://github.com/DestWish/HackMateLite-frontend
